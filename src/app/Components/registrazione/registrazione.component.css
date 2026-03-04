@@ -1,0 +1,53 @@
+.signInMaincontainer {
+    position: relative;
+    height: 100vh;
+    background-color: var(--primary-color);
+    overflow-x: hidden;
+}
+
+.signInContainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.signIn-form {
+    padding: 3%;
+    box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.2), 0 9px 26px 0 rgba(0, 0, 0, 0.19);
+}
+
+.signIn-form h3 {
+    text-align: center;
+    color: #333;
+}
+
+.signInContainer form {
+    padding: 5%;
+}
+
+.btnSubmit {
+    width: 40%;
+    border-radius: 0.5rem;
+    padding: 1.5%;
+    border: none;
+    cursor: pointer;
+}
+
+.signIn-form .btnSubmit {
+    font-weight: 600;
+    color: #fff;
+    background-color: #0062cc;
+}
+
+.form-group {
+    margin-top: 3%;
+}
+
+a:hover {
+    color: rgb(255, 255, 255);
+} 
+
+.btn {
+    padding: 8px 50px;
+} 

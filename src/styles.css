@@ -1,0 +1,33 @@
+/* Importa Bootstrap prima di definire le variabili */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sedgwick+Ave&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap');
+
+/* Definizione di colori radice come variabili */
+:root {
+  --primary-color: #cac4f8;
+  --secondary-color: #fc00b0;
+  /* Specifics */
+  --accent-color: #e74c3c;
+  --background-color: #ecf0f1;
+  --text-color: #0a1478;
+  --hover-color: white;
+  
+}
+
+/* Reset setting */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Attento, modifica un contenitore importato da Boostrap */
+.container-fluid {
+  --bs-gutter-x: 0rem !important;
+}
+
+body {
+  font-family: 'Pixelify Sans', sans-serif;
+}

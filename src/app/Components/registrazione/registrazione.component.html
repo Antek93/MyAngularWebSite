@@ -1,0 +1,55 @@
+<div class="container-fluid signInMaincontainer">
+    <div class="signInContainer container-fluid">
+        <div class="row d-flex justify-content-center">
+            <div class="col-md-6 signIn-form">
+                <form #signIn="ngForm">
+                    <!-- Intestazione del form -->
+                    <h3>Form di registrazione</h3>
+                    <!-- Campo per l'ID utente -->
+                    <div class="form-group">
+                        <input name="userid" type="text" class="form-control" id="userId" placeholder="Nome Utente"
+                            required>
+                    </div>
+
+                    <!-- Campo per la password -->
+                    <div class="form-group">
+                        <input name="password" type="password" class="form-control" id="password" placeholder="Password"
+                            required>
+                    </div>
+
+                    <!-- Gruppo di radio buttons -->
+                    <div class="mt-3 d-flex justify-content-evenly">
+                        <!-- Opzione Uno -->
+                        <div class="form-check">
+                            <label class="form-check-label" for="Uno">Uno</label>
+                            <input class="form-check-input" type="radio" id="Uno" name="radioInput" value="1">
+                        </div>
+
+                        <!-- Opzione Due -->
+                        <div class="form-check">
+                            <label class="form-check-label" for="Due">Due</label>
+                            <input class="form-check-input" type="radio" id="Due" name="radioInput" value="2">
+                        </div>
+
+                        <!-- Opzione Tre -->
+                        <div class="form-check">
+                            <label class="form-check-label" for="Tre">Tre</label>
+                            <input class="form-check-input" type="radio" id="Tre" name="radioInput" value="3">
+                        </div>
+                    </div>
+
+                    <!-- Pulsante di invio del form -->
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary">Registrati</button>
+                    </div>
+                    <div class="form-group">
+                        <a [routerLink]='["/login"]' class="registrato">
+                            Già registrato?
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="headerEnd"></div>

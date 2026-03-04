@@ -1,0 +1,114 @@
+<div id="head"
+	class="container-fluid firstPageContainer">
+	<!-- Immagine di backgrounde header intero -->
+	<img src="{{ path }}"
+		class="img-fluid"
+		alt="Descrizione dell'immagine">
+	<!-- Titolo di benvenuto -->
+	<div class="mainTitle">{{ mainTitle }}</div>
+	<div *ngIf="!BasicAuth.isLogged()"
+		class="greetingGuest">
+		{{ guest }}
+	</div>
+	<div *ngIf="BasicAuth.isLogged()"
+		class="greetingGuest">
+		{{ BasicAuth.loggedUser() | titlecase }}
+	</div>
+	<!-- Contenitore sezione login nell'header -->
+	<div *ngIf="!BasicAuth.isLogged()"
+		class="loginContainer">
+		<div class="d-flex justify-content-between">
+			<!-- Contenitore del primo bottone -->
+			<div class="buttonStyle">
+				<!-- Contenitore background immagini bottone -->
+				<div class="positionSpecific imgSpecific">
+					<img src="../../../assets/acquamarine.png"
+						alt
+						class="img-fluid">
+				</div>
+				<!-- Contenitore bottone e funzionalità -->
+				<div class="positionSpecific buttonText text-center">
+					<div class="buttonSpecific">
+						<a>
+							<input [(ngModel)]="guest"
+								type="text"
+								id="nameButton"
+								name="name"
+								placeholder="Insert name"
+								maxlength="10"
+								autocomplete="off">
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- Contenitore del secondo bottone -->
+			<div class="buttonStyle">
+				<!-- Contenitore background immagini bottone -->
+				<div class="positionSpecific imgContainerButton">
+					<img src="../../../assets/violet.png"
+						alt
+						class="img-fluid">
+				</div>
+				<!-- Contenitore bottone e funzionalità -->
+				<div class="positionSpecific buttonText text-center">
+					<button class="buttonSpecific">
+						<a (click)="reloadPage()">
+							{{ emptyName | titlecase }}
+						</a>
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="container-fluid secondPageContainer">
+	<!-- Immagine di backgrounde header intero -->
+	<img src="{{ path2 }}"
+		class="img-fluid"
+		alt="Descrizione dell'immagine">
+	<div class="animazioneBase yellowTruck">
+		<img src="{{ camionList[0] }}"
+			alt>
+		<div class="blockTitleFixed">
+			<a>
+				<p class="truckTextfixed">
+					Pixel art must never die
+				</p>
+			</a>
+		</div>
+	</div>
+	<div class="animazioneBase lightBlueTruck">
+		<img src="{{ camionList[1] }}"
+			alt>
+	</div>
+	<div class="animazioneBase redTruck">
+		<img src="{{ camionList[2] }}"
+			alt>
+		<div *ngIf="!BasicAuth.isLogged()"
+			class="blockTitle">
+			<p class="truckText">
+				Ciao {{ guest | lowercase }} e benvenuto!
+			</p>
+		</div>
+		<div *ngIf="BasicAuth.isLogged()"
+			class="blockTitle">
+			<p class="truckText">
+				Ciao {{ BasicAuth.loggedUser() | lowercase }} e benvenuto!
+			</p>
+		</div>
+	</div>
+</div>
+<div class="container-fluid thirdPageContainer">
+	<!-- Immagine di backgrounde header intero -->
+	<img src="{{ path3 }}"
+		class="img-fluid"
+		alt="Descrizione dell'immagine">
+	<div class="wallTitle mainWallTitle text-center">{{ mainWallTitle }}</div>
+	<div class="wallTitle secondWallTitle text-center">
+		{{ secondWallTitle }}
+	</div>
+	<div class="angularContainer">
+		<img src="{{ path4 }}"
+			alt="Descrizione dell'immagine">
+	</div>
+</div>

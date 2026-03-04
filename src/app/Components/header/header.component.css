@@ -1,0 +1,126 @@
+.display {
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerStyle {
+  font-family: 'Pixelify Sans', sans-serif;
+  font-size: 34px;
+  font-weight: bold;
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  height: 10vh;
+  background-color: var(--primary-color);
+  z-index: 33;
+}
+
+.img-fluid {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a:hover {
+  color: var(--hover-color);
+}
+
+.nav-link {
+  color: var(--text-color);
+}
+
+a {
+  color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
+}
+
+.navBarContainer {
+  width: 100%;
+  position: absolute;
+  height: inherit;
+}
+
+.navbar {
+  height: inherit;
+}
+
+.menuItem {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-item {
+  width: calc(100% / 3);
+  text-align: center;
+}
+
+.nav-item>button {
+  background-color: transparent;
+  border: none;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+.navbar {
+  transition: top 0.3s;
+  width: 100%;
+}
+
+.dropdown-menu {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 100%;
+}
+
+.dropdown-menu>div>li>a {
+  color: var(--hover-color);
+  font-size: 20px;
+  font-weight: lighter;
+}
+
+.dropdown-menu>div>li {
+width: calc(100% / 3);
+}
+
+.dropdown-menu>div>li>a:hover {
+  color: var(--text-color);
+  font-size: 23px;
+  border-radius: 20px;
+}
+
+.dropdown-toggle {
+  border: 0;
+  background-color: var(--primary-color);
+  font-size: 36px;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.dropdown-toggle::after {
+  content: none;
+}
+
+.dropdown-toggle:hover {
+  color: var(--hover-color);
+}
+
+.navbar-nav li a,
+.navbar-nav li {
+  text-decoration: none;
+}
+
+.nav-item.active {
+  background-color: transparent !important;
+}

@@ -1,0 +1,49 @@
+<!-- Hedear Container e Stile Container -->
+<div class="container-fluid headerStyle">
+	<!-- Contenitore della navbar -->
+	<div class="navBarContainer">
+		<nav class="navbar navbar-expand-lg navbar-light">
+			<!-- Contenitore delle voci nella navbar -->
+			<div class="menuItem d-flex">
+				<ul class="navbar-nav d-flex">
+					<!-- Home bottone -->
+					<li class="nav-item active">
+						<a [routerLink]="['/home']"
+							class="nav-link text-decoration-none">
+							{{ home | titlecase }}
+						</a>
+					</li>
+					<!-- Menù a tendina bottone -->
+					<li class="dropdown nav-item">
+						<button class="dropdown-toggle"
+							type="button"
+							data-bs-toggle="dropdown"
+							aria-expanded="false">
+							{{ menu | titlecase }}
+						</button>
+						<!-- Opzioni delle tendine -->
+						<ul class="dropdown-menu">
+							<div class="d-flex justify-content-evenly">
+								<li class="text-center">
+									<a (click)="scrollToSectionChiSono()"
+										class="dropdown-item">
+										{{ chiSono | titlecase }}
+									</a>
+								</li>
+							</div>
+						</ul>
+					</li>
+					<!-- Scarica il mio curriculum -->
+					<li class="nav-item">
+						<button>
+							<a (click)="downloadmyCv()"
+								class="nav-link text-decoration-none">
+								{{ downloadCv }}
+							</a>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</div>
+</div>
